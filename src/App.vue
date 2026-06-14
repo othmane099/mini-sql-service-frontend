@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { RouterLink, RouterView } from 'vue-router'
 
-const nav = [
+const nav: { to: string; label: string; disabled?: boolean }[] = [
   { to: '/connections', label: 'Connections' },
   { to: '/query', label: 'Query' },
   { to: '/agent', label: 'Agent' },
-  { to: '/charts', label: 'Charts', disabled: true },
+  { to: '/charts', label: 'Charts' },
 ]
 </script>
 

@@ -91,6 +91,6 @@ export const api = {
   },
 
   // Charts
-  listCharts: () => request<unknown[]>('/agent/charts'),
+  listCharts: () => request<string[]>('/agent/charts'),
   chartUrl: (chartId: string) => `${BASE_URL}/agent/charts/${chartId}`,
 }

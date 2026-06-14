@@ -24,6 +24,11 @@ const router = createRouter({
       name: 'agent',
       component: () => import('@/views/AgentView.vue'),
     },
+    {
+      path: '/charts',
+      name: 'charts',
+      component: () => import('@/views/ChartsView.vue'),
+    },
   ],
 })
 
