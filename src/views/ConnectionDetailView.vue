@@ -118,6 +118,9 @@ async function remove() {
         >
           {{ testResult.success ? '● Reachable' : '● Failed' }}
         </span>
+        <RouterLink :to="`/query?connection=${id}`">
+          <UiButton size="sm">Query →</UiButton>
+        </RouterLink>
         <UiButton variant="secondary" size="sm" :loading="testing" @click="runTest">Test</UiButton>
         <UiButton variant="danger" size="sm" @click="confirmDelete = true">Delete</UiButton>
       </div>

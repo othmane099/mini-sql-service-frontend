@@ -48,6 +48,12 @@ export interface Schema {
 export interface QueryResult {
   columns: string[]
   rows: unknown[][]
+  truncated: boolean
+}
+
+export interface GeneratedQuery {
+  sql: string
+  explanation: string
 }
 
 export type HistoryEventType = 'GENERATE' | 'EXECUTE' | 'EXPLAIN'

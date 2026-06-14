@@ -1,6 +1,7 @@
 import type {
   Connection,
   ConnectionCreate,
+  GeneratedQuery,
   HistoryEntry,
   HistoryEventType,
   QueryResult,
@@ -59,7 +60,7 @@ export const api = {
 
   // Queries
   generateSql: (id: string, question: string) =>
-    request<{ sql: string }>(`/connections/${id}/query`, {
+    request<GeneratedQuery>(`/connections/${id}/query`, {
       method: 'POST',
       body: JSON.stringify({ question }),
     }),

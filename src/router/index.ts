@@ -14,6 +14,11 @@ const router = createRouter({
       name: 'connection-detail',
       component: () => import('@/views/ConnectionDetailView.vue'),
     },
+    {
+      path: '/query',
+      name: 'query',
+      component: () => import('@/views/QueryView.vue'),
+    },
   ],
 })
 
