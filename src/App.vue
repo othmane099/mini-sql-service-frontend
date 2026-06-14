@@ -4,8 +4,8 @@ import { RouterLink, RouterView } from 'vue-router'
 const nav = [
   { to: '/connections', label: 'Connections' },
   { to: '/query', label: 'Query' },
+  { to: '/agent', label: 'Agent' },
   { to: '/charts', label: 'Charts', disabled: true },
-  { to: '/agent', label: 'Agent', disabled: true },
 ]
 </script>
 

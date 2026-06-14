@@ -11,6 +11,15 @@ import type {
 
 const BASE_URL = import.meta.env.VITE_API_BASE_URL ?? '/api/v1'
 
+/** WebSocket URL for the chart agent, derived from the REST base. */
+export function agentWsUrl(): string {
+  if (/^https?:\/\//i.test(BASE_URL)) {
+    return BASE_URL.replace(/^http/i, 'ws') + '/agent/chart'
+  }
+  const proto = location.protocol === 'https:' ? 'wss:' : 'ws:'
+  return `${proto}//${location.host}${BASE_URL}/agent/chart`
+}
+
 export class ApiError extends Error {
   status: number
   requestId?: string
